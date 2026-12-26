@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fafafa;
+  font-family: 'Roboto', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.magic {
+  background-color: #f9ca24;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  border: 0;
+  border-radius: 3px;
+  font-size: 16px;
+  padding: 12px 20px;
+  cursor: pointer;
+  position: fixed;
+  top: 20px;
+  letter-spacing: 1px;
+  box-shadow: 0 3px rgba(249, 202, 36, 0.5);
+  z-index: 100;
+}
+
+.magic:focus {
+  outline: none;
+}
+
+.magic:active {
+  box-shadow: none;
+  transform: translateY(2px);
+}
+
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  height: 500px;
+  width: 500px;
+  position: relative;
+  transition: 0.4s ease;
+}
+
+.boxes.big {
+  width: 600px;
+  height: 600px;
+}
+
+.boxes.big .box {
+  transform: rotateZ(360deg);
+}
+
+.box {
+  background-image: url('https://media.giphy.com/media/EZqwsBSPlvSda/giphy.gif');
+  background-repeat: no-repeat;
+  background-size: 500px 500px;
+  position: relative;
+  height: 125px;
+  width: 125px;
+  transition: 0.4s ease;
+}
+
+.box::after {
+  content: '';
+  background-color: #f6e58d;
+  position: absolute;
+  top: 8px;
+  right: -15px;
+  height: 100%;
+  width: 15px;
+  transform: skewY(45deg);
+}
+
+.box::before {
+  content: '';
+  background-color: #f9ca24;
+  position: absolute;
+  bottom: -15px;
+  left: 8px;
+  height: 15px;
+  width: 100%;
+  transform: skewX(45deg);
+}
+
+/* ===== Gadway Tech brand theme (2026 rebuild) ===== */
+:root {
+  --gadway-navy: #0b1226;
+  --gadway-surface: #16224a;
+  --gadway-accent: #2dd4bf;
+  --gadway-text: #eef2ff;
+}
+body {
+  background: linear-gradient(135deg, #0b1226 0%, #16225c 60%, #1e2a63 100%) !important;
+  color: var(--gadway-text);
+}
+h1, h2, h3, h4 { color: var(--gadway-text); }
+a { color: var(--gadway-accent); }
+button, .btn {
+  background-color: var(--gadway-accent) !important;
+  color: #0b1226 !important;
+  border-color: var(--gadway-accent) !important;
+}
+button:hover, .btn:hover { filter: brightness(1.1); }
+input, select, textarea {
+  background-color: rgba(11, 18, 38, .55);
+  color: var(--gadway-text);
+  border-color: var(--gadway-accent);
+}
+input::placeholder, textarea::placeholder { color: #aab6e8; }
+.card, .container, .note, .faq, .panel, .quiz-container, .testimonial-container,
+.movie, .key, .box, .empty, .user-info, .result-container, .settings,
+.bg-white, .content, .screen, .phone, .toast, .tag {
+  background-color: var(--gadway-surface);
+  color: var(--gadway-text);
+}
+.faq.active, .tag.highlight, .cup.full, .circle.active, .progress,
+li.completed, .repo, .choice, .rating.active, .rating:hover {
+  background-color: var(--gadway-accent) !important;
+  color: #0b1226 !important;
+}
+.text-gray-700, .text-gray-900 { color: #c7d0f5 !important; }
+.bg-black { background-color: var(--gadway-accent) !important; color: #0b1226 !important; }
+.split.left::before { background-color: rgba(11, 18, 38, .72) !important; }
+.split.right::before { background-color: rgba(22, 34, 74, .55) !important; }
+.arrow { color: var(--gadway-accent) !important; border-color: var(--gadway-accent) !important; }
+.toggle label { background-color: #2a3870; }
+.toggle input:checked + label { background-color: var(--gadway-accent); }
+::selection { background: var(--gadway-accent); color: #0b1226; }
